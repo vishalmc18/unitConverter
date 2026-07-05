@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "UnitConverter.Controllers.ConversionController",
+    "Method": "Convert",
+    "RelativePath": "api/Conversion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "UnitConverter.Models.Requests.ConvertRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
